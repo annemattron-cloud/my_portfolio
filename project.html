@@ -1,60 +1,408 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html lang=“en”>
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta charset=“UTF-8”>
+
+<meta name=“viewport” content=“width=device-width, initial-scale=1.0”>
+
 <title>Yoon Mi Mi Thant | Projects</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href=“https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap” rel=“stylesheet”>
+
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background: #fff9f6; color: #665451; font-family: 'Poppins', sans-serif; }
-  nav { padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; background: #fff0ed; position: sticky; top: 0; z-index: 10; }
-  .logo { font-family: 'Playfair Display', serif; font-size: 23px; color: #c77d8e; }
-  nav a { color: #725d59; text-decoration: none; margin-left: 20px; font-size: 13px; }
-  nav a:hover, nav a.active { color: #d58b9c; font-weight: 600; }
-  section { padding: 85px 10%; text-align: center; min-height: 75vh; }
-  .heading { font-family: 'Playfair Display', serif; color: #bd7889; font-size: 34px; margin-bottom: 30px; }
-  .projects { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 20px; text-align: left; }
-  .project { background: white; padding: 30px 20px; border-radius: 20px; box-shadow: 0 5px 25px #d9b5b522; }
-  .project h3 { color: #bd7889; margin-bottom: 12px; }
-  .project p { font-size: 13px; line-height: 1.8; }
-  footer { background: #fff0ed; text-align: center; padding: 28px; font-size: 12px; }
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  background: #fff9f6;
+
+  color: #665451;
+
+  font-family: ‘Poppins’, sans-serif;
+
+}
+
+/* Navigation */
+
+nav {
+
+  padding: 22px 8%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background: #fff0ed;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+}
+
+.logo {
+
+  font-family: ‘Playfair Display’, serif;
+
+  font-size: 23px;
+
+  color: #c77d8e;
+
+}
+
+nav a {
+
+  color: #725d59;
+
+  text-decoration: none;
+
+  margin-left: 20px;
+
+  font-size: 13px;
+
+}
+
+nav a:hover,
+
+nav a.active {
+
+  color: #d58b9c;
+
+  font-weight: 600;
+
+}
+
+/* Projects Section */
+
+section {
+
+  padding: 85px 10%;
+
+  text-align: center;
+
+  min-height: 75vh;
+
+}
+
+.heading {
+
+  font-family: ‘Playfair Display’, serif;
+
+  color: #bd7889;
+
+  font-size: 36px;
+
+  margin-bottom: 12px;
+
+}
+
+.subtitle {
+
+  font-size: 13px;
+
+  color: #967e79;
+
+  margin-bottom: 40px;
+
+}
+
+/* Project Cards */
+
+.projects {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+  gap: 25px;
+
+  text-align: left;
+
+}
+
+.project {
+
+  background: white;
+
+  padding: 30px 25px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 5px 25px #d9b5b522;
+
+  border: 1px solid #f7e5e7;
+
+  transition: 0.3s;
+
+}
+
+.project:hover {
+
+  transform: translateY(-7px);
+
+  box-shadow: 0 10px 30px #d9b5b544;
+
+}
+
+.project-number {
+
+  display: inline-block;
+
+  color: #d58b9c;
+
+  background: #fff0f2;
+
+  padding: 5px 13px;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+
+  letter-spacing: 1px;
+
+  margin-bottom: 15px;
+
+}
+
+.project h3 {
+
+  color: #bd7889;
+
+  font-family: ‘Playfair Display’, serif;
+
+  font-size: 21px;
+
+  line-height: 1.5;
+
+  margin-bottom: 15px;
+
+}
+
+.project h4 {
+
+  color: #765b58;
+
+  font-size: 13px;
+
+  margin: 15px 0 8px;
+
+}
+
+.project ul {
+
+  padding-left: 20px;
+
+}
+
+.project li {
+
+  font-size: 12px;
+
+  line-height: 1.9;
+
+  margin-bottom: 7px;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #fff0ed;
+
+  text-align: center;
+
+  padding: 28px;
+
+  font-size: 12px;
+
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+  nav {
+
+    flex-direction: column;
+
+    gap: 12px;
+
+  }
+
+  nav a {
+
+    margin: 5px;
+
+    font-size: 11px;
+
+  }
+
+  section {
+
+    padding: 60px 7%;
+
+  }
+
+  .heading {
+
+    font-size: 30px;
+
+  }
+
+  .projects {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .project {
+
+    padding: 25px 20px;
+
+  }
+
+}
+
 </style>
+
 </head>
+
 <body>
 
+<!— Navigation —>
+
 <nav>
-  <div class="logo">Yoon ♡</div>
+
+  <div class=“logo”>Yoon ♡</div>
+
   <div>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="skills.html">Skills</a>
-    <a href="project.html" class="active">Projects</a>
-    <a href="contact.html">Contact</a>
+
+    <a href=“index.html”>Home</a>
+
+    <a href=“about.html”>About</a>
+
+    <a href=“skills.html”>Skills</a>
+
+    <a href=“project.html” class=“active”>Projects</a>
+
+    <a href=“contact.html”>Contact</a>
+
   </div>
+
 </nav>
 
+<!— Projects —>
+
 <section>
-  <h2 class="heading">My Projects 🎀</h2>
-  <div class="projects">
-    <div class="project">
-      <h3>♡ Virtual Mouse & Keyboard</h3>
-      <p>A computer vision project using hand gestures with Python, OpenCV and MediaPipe.</p>
+
+  <h2 class=“heading”>My Projects 🎀</h2>
+
+  <p class=“subtitle”>
+
+    Here are some projects I have worked on.
+
+  </p>
+
+  <div class=“projects”>
+
+    <!— Project 1 —>
+
+    <div class=“project”>
+
+      <span class=“project-number”>PROJECT 01</span>
+
+      <h3>♡ Airline Passenger Boarding System</h3>
+
+      <h4>Project Description</h4>
+
+      <ul>
+
+        <li>Developed an Airline Passenger Boarding System to manage passenger information and boarding processes.</li>
+
+        <li>Worked on passenger registration, flight details, and boarding information management.</li>
+
+        <li>Helped organize passenger records and boarding-related operations.</li>
+
+      </ul>
+
     </div>
-    <div class="project">
-      <h3>♡ ActivePlus Smart Gym</h3>
-      <p>A smart gym management system designed to manage memberships, trainers and fitness activities.</p>
+
+    <!— Project 2 —>
+
+    <div class=“project”>
+
+      <span class=“project-number”>PROJECT 02</span>
+
+      <h3>♡ Smart Gym & Fitness Management System</h3>
+
+      <h4>Project Description</h4>
+
+      <ul>
+
+        <li>Developed a Smart Gym & Fitness Management System to manage gym members, trainers, and membership packages.</li>
+        <li>Implemented member management, fitness recommendations, and payment records.</li>
+
+        <li>Worked on managing gym activities and membership information.</li>
+
+      </ul>
+
     </div>
-    <div class="project">
-      <h3>♡ My Portfolio Website</h3>
-      <p>My personal portfolio website created using HTML and CSS and hosted on GitHub Pages.</p>
+
+    <!— Project 3 —>
+
+    <div class=“project”>
+
+      <span class=“project-number”>PROJECT 03</span>
+
+      <h3>♡ Hotel Booking System</h3>
+
+      <h4>Project Description</h4>
+
+      <ul>
+
+        <li>Developed a Hotel Booking System to manage hotel room reservations and customer information.</li>
+
+        <li>Worked on room availability, booking details, and reservation management.</li>
+
+        <li>Organized customer and reservation information for easier management.</li>
+
+      </ul>
+
     </div>
+
   </div>
+
 </section>
 
+<!— Footer —>
+
 <footer>
-  Made with ♡ by Yoon Mi Mi Thant <br> © 2026 All Rights Reserved
+
+  Made with ♡ by Yoon Mi Mi Thant
+
+  <br>
+
+  © 2026 All Rights Reserved
+
 </footer>
 
 </body>
+
 </html>
