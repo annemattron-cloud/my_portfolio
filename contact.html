@@ -1,49 +1,418 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html lang=“en”>
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta charset=“UTF-8”>
+
+<meta name=“viewport” content=“width=device-width, initial-scale=1.0”>
+
 <title>Yoon Mi Mi Thant | Contact</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href=“https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap” rel=“stylesheet”>
+
 <style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background: #fff9f6; color: #665451; font-family: 'Poppins', sans-serif; }
-  nav { padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; background: #fff0ed; position: sticky; top: 0; z-index: 10; }
-  .logo { font-family: 'Playfair Display', serif; font-size: 23px; color: #c77d8e; }
-  nav a { color: #725d59; text-decoration: none; margin-left: 20px; font-size: 13px; }
-  nav a:hover, nav a.active { color: #d58b9c; font-weight: 600; }
-  section { padding: 85px 10%; text-align: center; min-height: 75vh; display: flex; flex-direction: column; justify-content: center; }
-  .heading { font-family: 'Playfair Display', serif; color: #bd7889; font-size: 34px; margin-bottom: 30px; }
-  .card { max-width: 700px; margin: auto; padding: 35px; background: white; border-radius: 22px; box-shadow: 0 8px 30px #d9b5b522; }
-  .card p { font-size: 14px; line-height: 2; margin-bottom: 10px; }
-  .card a { color: #bd7889; text-decoration: none; }
-  footer { background: #fff0ed; text-align: center; padding: 28px; font-size: 12px; }
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  background: #fff9f6;
+
+  color: #665451;
+
+  font-family: ‘Poppins’, sans-serif;
+
+}
+
+/* Navigation */
+
+nav {
+
+  padding: 22px 8%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background: #fff0ed;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+}
+
+.logo {
+
+  font-family: ‘Playfair Display’, serif;
+
+  font-size: 23px;
+
+  color: #c77d8e;
+
+}
+
+nav a {
+
+  color: #725d59;
+
+  text-decoration: none;
+
+  margin-left: 20px;
+
+  font-size: 13px;
+
+}
+
+nav a:hover,
+
+nav a.active {
+
+  color: #d58b9c;
+
+  font-weight: 600;
+
+}
+
+/* Contact Section */
+
+section {
+
+  padding: 85px 10%;
+
+  text-align: center;
+
+  min-height: 75vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+}
+
+.heading {
+
+  font-family: ‘Playfair Display’, serif;
+
+  color: #bd7889;
+
+  font-size: 38px;
+
+  margin-bottom: 12px;
+
+}
+
+.subtitle {
+
+  font-size: 13px;
+
+  color: #967e79;
+
+  margin-bottom: 35px;
+
+}
+
+/* Contact Card */
+
+.card {
+
+  max-width: 650px;
+
+  width: 100%;
+
+  margin: auto;
+
+  padding: 35px;
+
+  background: white;
+
+  border-radius: 22px;
+
+  box-shadow: 0 8px 30px #d9b5b522;
+
+  border: 1px solid #f7e5e7;
+
+  text-align: left;
+
+}
+
+.contact-item {
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 18px;
+
+  padding: 18px 10px;
+
+  border-bottom: 1px solid #f6e8e9;
+
+}
+
+.contact-item:last-child {
+
+  border-bottom: none;
+
+}
+
+.contact-icon {
+
+  background: #fff0f2;
+
+  color: #bd7889;
+
+  width: 45px;
+
+  height: 45px;
+
+  min-width: 45px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 20px;
+
+}
+
+.contact-info h3 {
+
+  color: #bd7889;
+
+  font-size: 14px;
+
+  margin-bottom: 5px;
+
+}
+
+.contact-info p,
+
+.contact-info a {
+
+  font-size: 13px;
+
+  color: #725d59;
+
+  text-decoration: none;
+
+  overflow-wrap: anywhere;
+
+}
+
+.contact-info a:hover {
+
+  color: #d58b9c;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #fff0ed;
+
+  text-align: center;
+
+  padding: 28px;
+
+  font-size: 12px;
+
+}
+
+/* Mobile */
+
+@media(max-width:600px) {
+
+  nav {
+
+    flex-direction: column;
+
+    gap: 12px;
+
+  }
+
+  nav a {
+
+    margin: 5px;
+
+    font-size: 11px;
+
+  }
+
+  section {
+
+    padding: 60px 7%;
+
+  }
+
+  .heading {
+
+    font-size: 32px;
+
+  }
+
+  .card {
+
+    padding: 20px 15px;
+
+  }
+
+}
+
 </style>
+
 </head>
+
 <body>
 
+<!— Navigation —>
+
 <nav>
-  <div class="logo">Yoon ♡</div>
+
+  <div class=“logo”>Yoon ♡</div>
+
   <div>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="skills.html">Skills</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html" class="active">Contact</a>
+
+    <a href=“index.html”>Home</a>
+
+    <a href=“about.html”>About</a>
+
+    <a href=“skills.html”>Skills</a>
+
+    <a href=“projects.html”>Projects</a>
+
+    <a href=“contact.html” class=“active”>Contact</a>
+
   </div>
+
 </nav>
 
+<!— Contact Section —>
+
 <section>
-  <h2 class="heading">Let’s Connect 💌</h2>
-  <div class="card">
-    <p>Email: <a href="mailto:yoonmimithant@email.com">your@email.com</a></p>
-    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">My GitHub Profile</a></p>
+
+  <h2 class=“heading”>Let’s Connect 💌</h2>
+
+  <p class=“subtitle”>
+
+    Feel free to contact me. I’d love to hear from you!
+
+  </p>
+
+  <div class=“card”>
+
+    <!— Phone —>
+
+    <div class=“contact-item”>
+
+      <div class=“contact-icon”>📱</div>
+
+      <div class=“contact-info”>
+
+        <h3>Phone Number</h3>
+
+        <a href=“tel:09790880377”>09790880377</a>
+
+      </div>
+
+    </div>
+
+    <!— Email —>
+
+    <div class=“contact-item”>
+
+      <div class=“contact-icon”>✉️</div>
+
+      <div class=“contact-info”>
+
+        <h3>Email Address</h3>
+
+        <a href=“mailto:yoonmimithant614@gmail.com”>
+
+          yoonmimithant614@gmail.com
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <!— Address —>
+
+    <div class=“contact-item”>
+
+      <div class=“contact-icon”>📍</div>
+
+      <div class=“contact-info”>
+
+        <h3>Address</h3>
+
+        <p>No(23) 4st Kyaiklat, Ayeyarwady, Myanmar</p>
+
+      </div>
+
+    </div>
+
+    <!— GitHub —>
+
+    <div class=“contact-item”>
+
+      <div class=“contact-icon”>💻</div>
+
+      <div class=“contact-info”>
+
+        <h3>GitHub Profile</h3>
+       <a href=“https://github.com/yourusername”
+
+           target=“_blank”
+
+           rel=“noopener noreferrer”>
+
+          Visit My GitHub Profile ↗
+
+        </a>
+
+      </div>
+
+    </div>
+
   </div>
+
 </section>
 
+<!— Footer —>
+
 <footer>
-  Made with ♡ by Yoon Mi Mi Thant <br> © 2026 All Rights Reserved
+
+  Made with ♡ by Yoon Mi Mi Thant
+
+  <br>
+
+  © 2026 All Rights Reserved
+
 </footer>
 
 </body>
+
 </html>
